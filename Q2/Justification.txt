@@ -1,0 +1,9 @@
+fork() is used to create a new child process from the parent process.
+
+waitpid() with the WNOHANG option allows the parent process to monitor the child without being blocked.
+
+SIGCHLD signal handling helps prevent zombie processes by automatically cleaning up terminated child processes.
+
+SIGTERM is used to safely terminate a child process when it exceeds the allowed execution time.
+
+The combination of process creation, monitoring, and signal handling provides efficient process management and prevents resource wastage caused by zombie processes.

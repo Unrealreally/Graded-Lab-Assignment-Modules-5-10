@@ -1,7 +1,7 @@
-The program creates a child process using fork(). 
+The program creates a child process using fork() and allows the parent process to monitor its execution.
 
-The parent process monitors the child using waitpid() with WNOHANG so it does not block.
+The parent uses waitpid() with the WNOHANG option so it can check the child status without being blocked.
 
-SIGCHLD handling automatically collects terminated child processes and prevents zombie processes.
+SIGCHLD signal handling automatically cleans up terminated child processes and prevents zombie processes.
 
-If the child exceeds the timeout limit, SIGTERM is sent to terminate it safely.
+If the child process exceeds the defined timeout limit, SIGTERM is sent to safely terminate the process.
