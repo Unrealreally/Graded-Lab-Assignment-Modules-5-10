@@ -1,0 +1,7 @@
+The most reliable recovery strategy is a combination of swap file recovery and regular backups. Swap files help recover the latest unsaved changes after a crash, while backups provide protection against data loss and file corruption.
+
+Backup files provide previously saved versions of the configuration file, but they may not contain recent changes.
+
+Undo history and registers are useful during an active vi session but are not dependable after a system crash.
+
+Therefore, using swap file recovery together with regular backups provides the safest protection for critical configuration files.

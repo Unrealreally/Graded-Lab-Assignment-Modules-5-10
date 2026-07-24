@@ -1,0 +1,18 @@
+vi provides several recovery mechanisms after an unexpected system crash.
+
+Swap files:
+vi automatically creates swap files while editing. They contain the latest unsaved changes and can be used to recover work using vi recovery commands.
+
+Undo history:
+Undo history stores changes made during the current editing session. It allows users to revert modifications but may not survive a crash.
+
+Registers:
+Registers store copied, deleted, or changed text. They can help recover small pieces of content but are not a complete recovery method.
+
+Backup files:
+Backup files contain previously saved versions of the configuration file. They are useful but may not include recent unsaved changes.
+
+Auto-recovery:
+Auto-recovery mechanisms attempt to restore unsaved work after a crash depending on vi configuration.
+
+The most reliable recovery method is swap file recovery because it stores the most recent editing state before the crash.
