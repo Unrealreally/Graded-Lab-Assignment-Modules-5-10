@@ -1,0 +1,7 @@
+The program implements a file processing utility using Linux system calls.
+
+The open() system call is used to create and open the employee record file. The write() system call stores employee records into the file. The lseek() system call moves the file pointer to a specific position, allowing individual records to be updated without rewriting the complete file.
+
+The read() system call retrieves employee records efficiently from the file. Finally, close() releases the file descriptor and frees system resources.
+
+This approach provides efficient random access file handling using low-level Linux system calls.

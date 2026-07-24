@@ -1,0 +1,11 @@
+The program uses Linux system calls instead of standard library file functions to demonstrate direct interaction with the operating system.
+
+open() is used because it provides controlled access to the file with required permissions.
+
+write() stores employee structures directly into the file, while read() retrieves stored records.
+
+lseek() is important because it allows the program to jump directly to a particular record location and update only that record instead of rewriting the entire file.
+
+close() ensures that the file descriptor is properly released after operations are completed.
+
+These techniques make the file processing utility efficient and suitable for secure record management.
