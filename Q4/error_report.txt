@@ -1,0 +1,7 @@
+ERROR Database connection failed
+ERROR File not found
+ERROR Server crashed
+ERROR Server crashed
+ERROR Server crashed
+ERROR Server crashed
+ERROR Server crashed

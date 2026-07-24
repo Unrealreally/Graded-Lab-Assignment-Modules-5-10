@@ -1,0 +1,9 @@
+The command pipeline uses tail, grep, and redirection to monitor and process log files efficiently.
+
+tail is used to display the latest log entries. The -f option can continuously monitor new entries in real time.
+
+grep ERROR extracts only the error messages from the log file.
+
+The output redirection operator (>) stores filtered error messages into a separate report file.
+
+This helps administrators identify problems quickly without checking the complete log file.

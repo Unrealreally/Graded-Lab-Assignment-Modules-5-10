@@ -1,0 +1,9 @@
+The pipe operator (|) connects multiple Linux commands together.
+
+tail reads the latest log entries, while grep searches and filters ERROR messages.
+
+Redirection (>) saves command output into error_report.txt instead of displaying it only on the terminal.
+
+The /dev/null device is used to discard unwanted output and keep the monitoring process clean.
+
+These commands improve efficiency by automating log monitoring and reducing unnecessary information.
