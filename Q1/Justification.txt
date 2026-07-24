@@ -1,0 +1,35 @@
+mkdir
+Used to create directories (such as submissions, backup, and screenshots) for organizing assignment files and outputs.
+
+echo
+Used to create sample student submission files with specific text content.
+
+cat > script.sh
+Used to create and write the Bash shell script directly in the terminal.
+
+chmod +x script.sh
+Used to grant execution permissions to the shell script.
+
+./script.sh
+Used to execute the submission processing and tracking script.
+
+cat
+Used to display the contents of report files and logs (`report.txt` and `errors.log`) in the terminal.
+
+md5sum
+Generates a unique cryptographic hash value for each file to ensure accurate duplicate content detection.
+
+awk
+Used to parse the `md5sum` output and extract just the hash string.
+
+cp
+Used to copy unique student submission files into the backup folder.
+
+>
+Redirects command output to create or overwrite a file.
+
+>>
+Appends new lines of output to an existing file without erasing prior content.
+
+2>>
+Redirects error or log outputs into the error tracking file (`errors.log`).

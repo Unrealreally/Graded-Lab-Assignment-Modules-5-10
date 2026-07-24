@@ -1,0 +1,35 @@
+1. mkdir submissions backup
+Explanation:
+This command created two folders. The submissions folder stores the student assignment files, while the backup folder stores only the unique files after processing.
+
+2. echo "Student A Code" > submissions/sub1.txt
+Explanation:
+This command created a sample submission file containing text representing student code.
+
+3. echo "Student A Code" > submissions/sub2.txt
+Explanation:
+This command created a second submission file with identical content to test duplicate file detection.
+
+4. echo "Student B Code" > submissions/sub3.txt
+Explanation:
+This command created a unique submission file with different content from the others.
+
+5. cat > script.sh
+Explanation:
+This command created and populated the Bash script used to process submissions, calculate hashes, detect duplicates, and generate reports.
+
+6. chmod +x script.sh
+Explanation:
+This command gave execute permission to the script so it could be run directly.
+
+7. ./script.sh
+Explanation:
+This command executed the shell script to check for duplicates, back up unique files, and log errors.
+
+8. cat report.txt
+Explanation:
+This command displayed the generated report showing the total processed files, duplicates, and backed-up files.
+
+9. cat errors.log
+Explanation:
+This command displayed the error log file showing recorded duplicate detections.
